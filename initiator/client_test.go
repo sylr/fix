@@ -18,9 +18,9 @@ import (
 
 	"sylr.dev/fix/v2/config"
 	fixerrors "sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
 	"sylr.dev/fix/v2/initiator"
 	"sylr.dev/fix/v2/initiator/initiatortest"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 // broker answers every NewOrderSingle with reports ExecutionReports, then

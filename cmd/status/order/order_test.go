@@ -13,11 +13,11 @@ import (
 	"sylr.dev/fix/v2/cli/options/optionstest"
 	"sylr.dev/fix/v2/config"
 	"sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
 	"sylr.dev/fix/v2/initiator"
 	"sylr.dev/fix/v2/initiator/initiatortest"
 	"sylr.dev/fix/v2/internal/fixmsg"
 	"sylr.dev/fix/v2/internal/fixmsg/fixmsgtest"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 func init() {

@@ -13,11 +13,11 @@ import (
 	"github.com/sylr/fix2/fix"
 	"github.com/sylr/fix2/fix/dictionary"
 
-	"sylr.dev/fix/v2/fix50sp2"
 	"sylr.dev/fix/v2/initiator"
 	"sylr.dev/fix/v2/initiator/initiatortest"
 	"sylr.dev/fix/v2/internal/fixmsg"
 	"sylr.dev/fix/v2/internal/fixmsg/fixmsgtest"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 func TestBuildExecutionReportVersions(t *testing.T) {

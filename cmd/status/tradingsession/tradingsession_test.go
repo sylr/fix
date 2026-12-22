@@ -16,9 +16,9 @@ import (
 
 	"sylr.dev/fix/v2/config"
 	fixerrors "sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
 	"sylr.dev/fix/v2/initiator/initiatortest"
 	"sylr.dev/fix/v2/internal/fixmsg/fixmsgtest"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 // setOptions sets the options of the command as its flags would, restoring

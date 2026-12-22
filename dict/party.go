@@ -1,7 +1,7 @@
 package dict
 
 import (
-	"sylr.dev/fix/v2/fix50sp2"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 var PartyIDSources = map[string]fix50sp2.PartyIDSource{

@@ -21,8 +21,8 @@ import (
 
 	"sylr.dev/fix/v2/config"
 	"sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
-	"sylr.dev/fix/v2/fixt11"
+	"sylr.dev/fix/v2/protos/fix50sp2"
+	"sylr.dev/fix/v2/protos/fixt11"
 )
 
 // Options configure a Client.

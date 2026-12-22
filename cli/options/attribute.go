@@ -8,7 +8,7 @@ import (
 	"sylr.dev/fix/v2/cli/complete"
 	"sylr.dev/fix/v2/dict"
 	"sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 // AttributeOptions are the flags of the NoOrderAttributes group of an order.

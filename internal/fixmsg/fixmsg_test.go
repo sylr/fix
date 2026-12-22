@@ -10,9 +10,9 @@ import (
 	"github.com/sylr/fix2/fix/session"
 
 	fixerrors "sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix43"
-	"sylr.dev/fix/v2/fix44"
-	"sylr.dev/fix/v2/fix50sp2"
+	"sylr.dev/fix/v2/protos/fix43"
+	"sylr.dev/fix/v2/protos/fix44"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 func marketDataRequest(beginString string, entryTypes ...fix50sp2.MDEntryType) *fix50sp2.MarketDataRequestBuilder {

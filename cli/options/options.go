@@ -8,7 +8,7 @@ import (
 
 	"github.com/sylr/fix2/fix"
 
-	"sylr.dev/fix/v2/fix50sp2"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 // Must panics if err is not nil: for the errors of setting up flags at

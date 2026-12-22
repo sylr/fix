@@ -9,8 +9,8 @@ import (
 	"sylr.dev/fix/v2/cli/options"
 	"sylr.dev/fix/v2/cli/options/optionstest"
 	"sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
 	"sylr.dev/fix/v2/internal/fixmsg/fixmsgtest"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 func TestDecimal(t *testing.T) {

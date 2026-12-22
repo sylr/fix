@@ -13,7 +13,7 @@ GOOS                     ?= $(GOENV_GOOS)
 GOARCH                   ?= $(GOENV_GOARCH)
 GOARM                    ?= $(GOENV_GOARM)
 GO_BUILD_SRC             := $(shell find . -name \*.go -type f) go.mod go.sum cmd/init/config/templates/* \
-                            $(wildcard fix43/*.xml fix43/*.xml.bz2 fix44/*.xml fix44/*.xml.bz2 fix50sp2/*.xml fix50sp2/*.xml.bz2 fixt11/*.xml fixt11/*.xml.bz2)
+                            $(wildcard protos/fix43/*.xml protos/fix43/*.xml.bz2 protos/fix44/*.xml protos/fix44/*.xml.bz2 protos/fix50sp2/*.xml protos/fix50sp2/*.xml.bz2 protos/fixt11/*.xml protos/fixt11/*.xml.bz2)
 GO_BUILD_EXTLDFLAGS      ?=
 GO_BUILD_TAGS            ?= acceptor,validator
 GO_BUILD_TARGET_DEPS     :=
@@ -158,11 +158,11 @@ dist/checksums : $(GO_CROSSBUILD_TARGETS)
 .PHONY: generate generate-verify
 
 generate:
-	$(GO) generate ./fix50sp2 ./fixt11
+	$(GO) generate ./protos/fix50sp2 ./protos/fixt11
 
 generate-verify: generate
-	git diff --exit-code -- fix50sp2 fixt11
-	test -z "$$(git status --porcelain -- fix50sp2 fixt11)"
+	git diff --exit-code -- protos/fix50sp2 protos/fixt11
+	test -z "$$(git status --porcelain -- protos/fix50sp2 protos/fixt11)"
 
 # -- go mod --------------------------------------------------------------------
 

@@ -19,7 +19,7 @@ import (
 	"github.com/sylr/fix2/fix/session"
 
 	"sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 // standard header and trailer tags.

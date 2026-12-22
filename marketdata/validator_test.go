@@ -12,7 +12,7 @@ import (
 	"github.com/sylr/fix2/fix/session"
 
 	"sylr.dev/fix/v2/errors"
-	"sylr.dev/fix/v2/fix50sp2"
+	"sylr.dev/fix/v2/protos/fix50sp2"
 )
 
 func order(action fix50sp2.MDUpdateAction, side fix50sp2.MDEntryType, id string, size float64) *fix50sp2.NoMDEntriesEntryBuilder {

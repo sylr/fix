@@ -1,10 +1,10 @@
 fix includes QuickFIX's FIX dictionaries, which are distributed under the QuickFIX
 Software License, Version 1.0 reproduced below:
 
-  - fix43/FIX43.xml.bz2
-  - fix44/FIX44.xml.bz2
-  - fix50sp2/FIX50SP2.full.xml.bz2, and fix50sp2/FIX50SP2.xml derived from it
-  - fixt11/FIXT11.xml
+  - protos/fix43/FIX43.xml.bz2
+  - protos/fix44/FIX44.xml.bz2
+  - protos/fix50sp2/FIX50SP2.full.xml.bz2, and protos/fix50sp2/FIX50SP2.xml derived from it
+  - protos/fixt11/FIXT11.xml
 
 Source: https://github.com/quickfix/quickfix/tree/master/spec
 

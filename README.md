@@ -88,15 +88,15 @@ go install -tags acceptor,validator sylr.dev/fix/v2@latest
 
 `fix` validates messages with the FIXT 1.1, FIX 5.0 SP2, FIX 4.4 and FIX 4.3 dictionaries it is
 built with, and sends and reads them with typed code [fix2gen](https://github.com/sylr/fix2)
-generates from the FIXT 1.1 and FIX 5.0 SP2 ones (packages `fixt11` and `fix50sp2`), whose tags
+generates from the FIXT 1.1 and FIX 5.0 SP2 ones (packages `protos/fixt11` and `protos/fix50sp2`), whose tags
 and values FIX 4.3 and 4.4 share. The FIX 4.3 and 4.4 dictionaries are QuickFIX's, whole
-(packages `fix43` and `fix44`). QuickFIX's FIX 5.0 SP2 dictionary is too large for fix2:
-`fix50sp2/FIX50SP2.xml` keeps only the messages `fix` uses, without the components describing
+(packages `protos/fix43` and `protos/fix44`). QuickFIX's FIX 5.0 SP2 dictionary is too large for fix2:
+`protos/fix50sp2/FIX50SP2.xml` keeps only the messages `fix` uses, without the components describing
 legs, underlyings and derivatives terms. Sessions using it accept the tags of those components
 (`skipChecks: [unknownTags]` is implied).
 
 ```shell
-# Regenerate the dictionaries and typed code, e.g. after adding a MsgType in fix50sp2/generate.go
+# Regenerate the dictionaries and typed code, e.g. after adding a MsgType in protos/fix50sp2/generate.go
 make generate
 ```
 

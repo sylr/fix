@@ -29,8 +29,8 @@ linters:
   exclusions:
     generated: lax
     paths:
-      - fix50sp2
-      - fixt11
+      - protos/fix50sp2
+      - protos/fixt11
 
 formatters:
   enable:
@@ -39,5 +39,5 @@ formatters:
   exclusions:
     generated: lax
     paths:
-      - fix50sp2
-      - fixt11
+      - protos/fix50sp2
+      - protos/fixt11
