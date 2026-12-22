@@ -24,6 +24,7 @@ jobs:
     - uses: actions/setup-go@v6
       with:
         go-version-file: go.mod
+        check-latest: true
 
     - name: Verify go mod
       run: make go-mod-verify
@@ -46,6 +47,7 @@ jobs:
     - uses: actions/setup-go@v6
       with:
         go-version-file: go.mod
+        check-latest: true
 
     - uses: golangci/golangci-lint-action@v9
       with:
@@ -61,6 +63,7 @@ jobs:
     - uses: actions/setup-go@v6
       with:
         go-version-file: go.mod
+        check-latest: true
 
     - name: Test
       run: make test
@@ -76,6 +79,7 @@ jobs:
     - uses: actions/setup-go@v6
       with:
         go-version-file: go.mod
+        check-latest: true
 
     - name: Build
       run: make build
